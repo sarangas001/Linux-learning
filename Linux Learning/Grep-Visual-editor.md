@@ -75,3 +75,131 @@ Quit Without Saving:
 ```sh
 Esc :q!
 ```
+
+-----
+
+# ✏️ SED Command
+
+## 1. Replace First Occurrence in Each Line
+
+Replace `TeluskoAI` with `Telusko`.
+
+```sh
+sed -i 's/TeluskoAI/Telusko/' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 2. Replace All Occurrences
+
+Replace all occurrences of `TeluskoAI` with `Telusko`.
+
+```sh
+sed -i 's/TeluskoAI/Telusko/g' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 3. Replace All Matching Words
+
+Replace all occurrences of `Telusko` with `TeluskoAI`.
+
+```sh
+sed -i 's/Telusko/TeluskoAI/g' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 4. Delete a Specific Line
+
+Delete line 4 from the file.
+
+```sh
+sed -i '4d' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 5. Delete the First Line
+
+```sh
+sed -i '1d' telueko.txt
+```
+
+```sh
+sed -i '1d' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 6. Insert a Line at a Specific Position
+
+Insert text before line 4.
+
+```sh
+sed -i '4i\telusko has live courses too' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 7. Delete the Last Line
+
+```sh
+sed -i '$d' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
+
+---
+
+## 8. Append a Line at the End of the File
+
+```sh
+sed -i '$a\You like it or not linux is must for devOps' telusko.txt
+```
+
+View file content:
+
+```sh
+cat telusko.txt
+```
